@@ -1,20 +1,20 @@
 {
-  "name": "yarn_api_client",
-  "package": "yarn-api-client",
-  "version": "1.0.0",
-  "title": "مكتبة yarn_api_client — مكتبة yarn_api_client للغة APL للغة APL",
-  "description": "مكتبة yarn_api_client للغة APL. كلمات عربية للغة APL تلف حزمة yarn_api_client.",
-  "entry": "yarn_api_client_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "yarn-api-client"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "yarn_api_client"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-yarn_api_client"
+ "name": "yarn_api_client",
+ "package": "yarn-api-client",
+ "version": "1.0.0",
+ "title": "مكتبة yarn_api_client للغة APL",
+ "description": "مكتبة yarn_api_client للغة APL. كلمات عربية للغة APL تلف حزمة yarn_api_client.",
+ "entry": "yarn_api_client_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "yarn-api-client"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "yarn_api_client"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-yarn_api_client"
 }
