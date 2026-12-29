@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة yarn_api_client للغة APL
 
 مكتبة yarn_api_client للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `yarn_api_client`.
